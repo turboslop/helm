@@ -1,3 +1,14 @@
 apiVersion: v1
-entries: {}
-generated: "2026-05-19T00:00:00Z"
+entries:
+  valkey-operator:
+  - apiVersion: v2
+    appVersion: v0.1.4
+    created: "2026-05-19T17:47:08.227008212Z"
+    description: A Helm chart for Kubernetes
+    digest: 979c4558cc1a213a6f65d860987896fbf55bcd97ddfea6e6879abe91711c62c1
+    name: valkey-operator
+    type: application
+    urls:
+    - https://turboslop.github.io/helm/valkey-operator-0.1.4.tgz
+    version: 0.1.4
+generated: "2026-05-19T17:47:08.226368355Z"
